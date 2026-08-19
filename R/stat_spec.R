@@ -19,7 +19,10 @@
 #' @param effect_size Character. Effect size type. Default is Hedges' g for two groups.
 #' @param effect_size_ci Character. Effect size CI method: \code{"wald"} (default),
 #'   \code{"boot"}, or \code{"none"}.
-#' @param effect_size_from Character. \code{"raw_data"} or \code{"model"}.
+#' @param effect_size_from Character. \code{"raw_data"} or \code{"model"}. For
+#'   model-based Hedges' g and Cohen's d, the group coefficient is standardized
+#'   by the full-model RMSE; Hedges' correction uses the model residual degrees
+#'   of freedom.
 #' @param effect_size_scope Character. \code{"two_group_only"}, \code{"pairwise"},
 #'   or \code{"none"}.
 #' @param p_adjust List. Multiple-testing specification with fields:
