@@ -50,7 +50,10 @@ such as \code{"gaussian"} or \code{"binomial"}.}
 \item{effect_size_ci}{Character. Effect size CI method: \code{"wald"} (default),
 \code{"boot"}, or \code{"none"}.}
 
-\item{effect_size_from}{Character. \code{"raw_data"} or \code{"model"}.}
+\item{effect_size_from}{Character. \code{"raw_data"} or \code{"model"}. For
+model-based Hedges' g and Cohen's d, the group coefficient is standardized
+by the full-model RMSE; Hedges' correction uses the model residual degrees
+of freedom.}
 
 \item{effect_size_scope}{Character. \code{"two_group_only"}, \code{"pairwise"},
 or \code{"none"}.}
